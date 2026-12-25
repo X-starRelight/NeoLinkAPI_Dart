@@ -1,0 +1,18 @@
+# https://dart.dev/guides/libraries/private-files
+# Dart / Pub
+.dart_tool/
+.packages
+.pub/
+build/
+pubspec.lock
+coverage/
+
+# IDE / editors
+.idea/
+*.iml
+.vscode/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
